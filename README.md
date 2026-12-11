@@ -49,20 +49,27 @@
 
 ## 💼 Experience
 
+### Freelance Full-Stack Developer — TSU Track Go (Real-Time Campus Tram Tracking System)
+*Jul – Dec 2026*
+
+- Main developer across backend and frontend; built the backend on a 4-layer Clean Architecture with CQRS (MediatR).
+- Live vehicle tracking via **SignalR (WebSocket)** with a geospatial algorithm snapping GPS to the real road route
+- JWT + Google OAuth, GPS-based auto boarding/alighting with QR scanning, and a points/rewards system
+- Built Admin Modules for buses, routes, stops and rewards, including KML route upload that validates stop order, computes distance, time and points, and saves in one transaction while open apps reload instantly.
+- `.NET` `Angular` `PostgreSQL` `EF Core` `SignalR`
+
+### Freelance Full-Stack Developer — Travel Phatthalung
+*Aug – Sep 2026*
+Tourism website and admin back office for Phatthalung Province · team of 3 · .NET 10, Angular 22, PostgreSQL
+- Owned the tourist-place and event features end to end — entities, REST API, admin pages (CRUD, search, image upload) and public pages — on Clean Architecture + CQRS.
+- Pushed admin edits to the home page in real time with SignalR, so visitors never need to reload.
+
 ### Developer (Contract) — NECTEC, AI Research Group
-*Mar 2026 – May 2026*
+*Mar – May 2026*
 
 - Migrated a vector database from **Milvus → pgvector** to simplify deployment, and implemented a Hamming Distance function matching open-iris logic
 - Built core biometric API endpoints (enrollment, 1:1 verification, 1:N identification), with load/accuracy testing and a deployment guide
 - `FastAPI` `PostgreSQL` `pgvector` `Docker`
-
-### Full-Stack Developer — TSU Track Go (Real-Time Campus Tram Tracking System)
-*Jul 2026 – Aug 2026*
-
-- Built a full-stack system with **.NET 10 REST API + Angular 21**, using **CQRS + MediatR** architecture
-- Live vehicle tracking via **SignalR (WebSocket)** with a geospatial algorithm snapping GPS to the real road route
-- JWT + Google OAuth, GPS-based auto boarding/alighting with QR scanning, and a points/rewards system
-- `.NET` `Angular` `PostgreSQL` `EF Core` `SignalR`
 
 ### AI Research Intern — NECTEC, AI Research Group
 *Nov 2025 – Feb 2026*
@@ -72,7 +79,7 @@
 - `Next.js` `FastAPI` `PostgreSQL` `Redis` `Docker`
 
 ### Quality Control Intern — i-Tail Corporation PCL
-*Mar 2025 – May 2025*
+*Mar – May 2025*
 
 - Built a production-tracking, QC and packaging data system with Excel export
 - `React` `Node.js` `SQL Server`
