@@ -58,11 +58,12 @@
 - Built Admin Modules for buses, routes, stops and rewards, including KML route upload that validates stop order, computes distance, time and points, and saves in one transaction while open apps reload instantly.
 - `.NET` `Angular` `PostgreSQL` `EF Core` `SignalR`
 
-### Freelance Full-Stack Developer — Travel Phatthalung
+### Freelance Full-Stack Developer — Travel Phatthalung (Tourism Website & Admin Back Office)
 *Aug – Sep 2026*
-Tourism website and admin back office for Phatthalung Province · team of 3 · .NET 10, Angular 22, PostgreSQL
-- Owned the tourist-place and event features end to end — entities, REST API, admin pages (CRUD, search, image upload) and public pages — on Clean Architecture + CQRS.
+
+- Owned the tourist-place and event features end to end — entities, REST API, admin pages (CRUD, search, image upload) and public pages — on Clean Architecture + CQRS, in a team of 3.
 - Pushed admin edits to the home page in real time with SignalR, so visitors never need to reload.
+- `.NET` `Angular` `PostgreSQL` `EF Core` `SignalR`
 
 ### Developer (Contract) — NECTEC, AI Research Group
 *Mar – May 2026*
